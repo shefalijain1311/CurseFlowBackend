@@ -1,0 +1,261 @@
+[
+  {
+    "id": "course01",
+    "title": "Python for Everybody",
+    "instructor": "Dr. Smith",
+    "duration": "~2 months",
+    "description": "Learn to program and analyze data with Python.",
+    "category": "Programming",
+    "level": "Beginner",
+    "partner": "Michigan Tech",
+    "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop",
+    "badgeText": "Free Trial",
+    "rating": 4.8,
+    "numReviews": 217105,
+    "skills": ["Python", "APIs", "Databases", "JSON"],
+    "details": {
+      "about": "This specialization introduces core Python programming concepts including data structures, networked application program interfaces, and databases.",
+      "outcomes": [
+        "Write Python programs to access web data",
+        "Use databases with Python",
+        "Process and visualize data"
+      ],
+      "courses": [
+        {"title": "Programming for Everybody", "description": "Getting started with Python.", "duration": "4 weeks"},
+        {"title": "Using Python to Access Web Data", "description": "APIs, JSON, and scraping.", "duration": "4 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Alex J.", "role": "Data Analyst", "quote": "Practical and beginner-friendly."}
+      ]
+    }
+  },
+  {
+    "id": "course02",
+    "title": "Web Development Bootcamp",
+    "instructor": "Prof. Johnson",
+    "duration": "12 weeks",
+    "description": "Full-stack web development from zero to deploy.",
+    "category": "Technology",
+    "level": "Beginner",
+    "partner": "Acme Institute",
+    "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.7,
+    "numReviews": 10234,
+    "skills": ["HTML", "CSS", "JavaScript", "React"],
+    "details": {
+      "about": "Complete web development track covering modern frontend and backend.",
+      "outcomes": ["Build responsive UIs", "Create REST APIs", "Deploy apps"],
+      "courses": [
+        {"title": "Frontend Foundations", "description": "HTML/CSS fundamentals.", "duration": "4 weeks"},
+        {"title": "JavaScript & React", "description": "Interactive UIs with React.", "duration": "4 weeks"},
+        {"title": "Node & APIs", "description": "Server-side development.", "duration": "4 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Priya K.", "role": "Frontend Dev", "quote": "Great structure and projects."}
+      ]
+    }
+  },
+  {
+    "id": "course03",
+    "title": "Data Science Fundamentals",
+    "instructor": "Dr. Williams",
+    "duration": "8 weeks",
+    "description": "Statistics and data visualization techniques.",
+    "category": "Data Science",
+    "level": "Intermediate",
+    "partner": "DataWorks University",
+    "imageUrl": "https://images.unsplash.com/photo-1517520287167-4bbf64a00d66?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.6,
+    "numReviews": 18420,
+    "skills": ["Statistics", "Pandas", "Visualization"],
+    "details": {
+      "about": "Hands-on intro to core data science skills.",
+      "outcomes": ["Analyze datasets", "Create visualizations", "Communicate insights"],
+      "courses": [
+        {"title": "Stats for DS", "description": "Descriptive and inferential stats.", "duration": "3 weeks"},
+        {"title": "Data Wrangling", "description": "Cleaning and transforming data.", "duration": "3 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Marco R.", "role": "BI Analyst", "quote": "Very clear explanations."}
+      ]
+    }
+  },
+  {
+    "id": "course04",
+    "title": "Intro to AI",
+    "instructor": "Dr. Smith",
+    "duration": "6 weeks",
+    "description": "Learn the fundamentals of Artificial Intelligence and machine learning concepts.",
+    "category": "Technology",
+    "level": "Beginner",
+    "partner": "AI Labs",
+    "imageUrl": "https://images.unsplash.com/photo-1600267175161-cfaa711b4a6e?q=80&w=1200&auto=format&fit=crop",
+    "badgeText": "Beginner Friendly",
+    "rating": 4.6,
+    "numReviews": 58210,
+    "skills": ["AI Basics", "ML Concepts", "Ethics"],
+    "details": {
+      "about": "Foundational introduction to AI concepts, history, and applications.",
+      "outcomes": ["Understand core AI terms", "Differentiate ML vs AI", "Evaluate use cases"],
+      "courses": [
+        {"title": "AI Foundations", "description": "Core ideas and history.", "duration": "3 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Lee W.", "role": "Student", "quote": "Clear, engaging intro to AI."}
+      ]
+    }
+  },
+  {
+    "id": "course05",
+    "title": "Advanced React Development",
+    "instructor": "Mr. Davis",
+    "duration": "10 weeks",
+    "description": "Deep dive into React ecosystem, state management, and advanced patterns.",
+    "category": "Technology",
+    "level": "Advanced",
+    "partner": "Acme Institute",
+    "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop",
+    "badgeText": "Project-based",
+    "rating": 4.8,
+    "numReviews": 40210,
+    "skills": ["React", "Hooks", "State Management", "Performance"],
+    "details": {
+      "about": "Master advanced React techniques, performance tuning, and architecture patterns.",
+      "outcomes": ["Build scalable React apps", "Optimize performance", "Adopt advanced patterns"],
+      "courses": [
+        {"title": "Advanced Hooks", "description": "Custom hooks and composition.", "duration": "3 weeks"},
+        {"title": "State Management", "description": "Context, reducers, and beyond.", "duration": "3 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Sara M.", "role": "Senior FE Engineer", "quote": "Elevated my React skills to the next level."}
+      ]
+    }
+  },
+  {
+    "id": "course06",
+    "title": "Cybersecurity Essentials",
+    "instructor": "Dr. Chen",
+    "duration": "6 weeks",
+    "description": "Learn cybersecurity fundamentals, threat assessment, and protection strategies.",
+    "category": "Security",
+    "level": "Intermediate",
+    "partner": "SecureOps Academy",
+    "imageUrl": "https://images.unsplash.com/photo-1556157381-36ea5d0d3d18?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.7,
+    "numReviews": 12890,
+    "skills": ["Threat Modeling", "Network Security", "OWASP"],
+    "details": {
+      "about": "Core security concepts and hands-on labs to defend modern systems.",
+      "outcomes": ["Assess risks", "Secure networks", "Apply best practices"],
+      "courses": [
+        {"title": "Security Basics", "description": "Core concepts and terminology.", "duration": "2 weeks"},
+        {"title": "Network Security", "description": "Firewalls, IDS/IPS, TLS.", "duration": "2 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Noah F.", "role": "Security Analyst", "quote": "Excellent introduction with practical labs."}
+      ]
+    }
+  },
+  {
+    "id": "course07",
+    "title": "Cloud Computing with AWS",
+    "instructor": "Mr. Anderson",
+    "duration": "10 weeks",
+    "description": "Comprehensive guide to Amazon Web Services and cloud infrastructure.",
+    "category": "Cloud",
+    "level": "Advanced",
+    "partner": "CloudWorks",
+    "imageUrl": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.7,
+    "numReviews": 22110,
+    "skills": ["AWS", "VPC", "EC2", "S3"],
+    "details": {
+      "about": "Design and operate secure, scalable AWS architectures.",
+      "outcomes": ["Build VPCs", "Manage compute & storage", "Automate deployments"],
+      "courses": [
+        {"title": "AWS Foundations", "description": "Core services overview.", "duration": "3 weeks"},
+        {"title": "Architecting on AWS", "description": "Design principles and patterns.", "duration": "4 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Isha R.", "role": "Cloud Engineer", "quote": "Real-world oriented and thorough."}
+      ]
+    }
+  },
+  {
+    "id": "course08",
+    "title": "UX/UI Design Principles",
+    "instructor": "Ms. Taylor",
+    "duration": "8 weeks",
+    "description": "Master user experience and interface design principles for digital products.",
+    "category": "Design",
+    "level": "Beginner",
+    "partner": "DesignHub",
+    "imageUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.6,
+    "numReviews": 15670,
+    "skills": ["UX Research", "Wireframing", "Prototyping"],
+    "details": {
+      "about": "Human-centered design foundations with practical projects.",
+      "outcomes": ["Plan research", "Create wireframes", "Run usability tests"],
+      "courses": [
+        {"title": "Design Thinking", "description": "Empathy to testing.", "duration": "3 weeks"},
+        {"title": "UI Patterns", "description": "Visual hierarchy & components.", "duration": "3 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Leo V.", "role": "Product Designer", "quote": "Good balance of theory and practice."}
+      ]
+    }
+  },
+  {
+    "id": "course09",
+    "title": "Foundations of Generative AI",
+    "instructor": "Dr. Nguyen",
+    "duration": "6 weeks",
+    "description": "Introduction to LLMs, diffusion models, and prompt engineering.",
+    "category": "AI",
+    "level": "Intermediate",
+    "partner": "AI Labs",
+    "imageUrl": "https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?q=80&w=1200&auto=format&fit=crop",
+    "badgeText": "Hot",
+    "rating": 4.9,
+    "numReviews": 12045,
+    "skills": ["LLMs", "Prompting", "Diffusion"],
+    "details": {
+      "about": "Build intuition for modern generative AI techniques and applications.",
+      "outcomes": ["Explain LLMs", "Tune prompts", "Evaluate outputs"],
+      "courses": [
+        {"title": "LLM Basics", "description": "Tokens, embeddings, inference.", "duration": "2 weeks"},
+        {"title": "Diffusion Models", "description": "From noise to images.", "duration": "2 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Kara P.", "role": "ML Engineer", "quote": "Clear and practical examples."}
+      ]
+    }
+  },
+  {
+    "id": "course10",
+    "title": "Kubernetes in Practice",
+    "instructor": "Ms. Patel",
+    "duration": "7 weeks",
+    "description": "Operate and troubleshoot Kubernetes clusters with real scenarios.",
+    "category": "DevOps",
+    "level": "Advanced",
+    "partner": "CloudWorks",
+    "imageUrl": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop",
+    "badgeText": "Hands-on",
+    "rating": 4.8,
+    "numReviews": 17890,
+    "skills": ["Kubernetes", "Helm", "Observability"],
+    "details": {
+      "about": "Real-world labs on deployments, networking, and observability.",
+      "outcomes": ["Deploy apps", "Debug clusters", "Implement monitoring"],
+      "courses": [
+        {"title": "Core Workloads", "description": "Pods, ReplicaSets, Deployments.", "duration": "2 weeks"},
+        {"title": "Networking & Ingress", "description": "Services, Ingress, DNS.", "duration": "2 weeks"}
+      ],
+      "testimonials": [
+        {"name": "Omar S.", "role": "SRE", "quote": "Exactly what I needed on the job."}
+      ]
+    }
+  }
+]
